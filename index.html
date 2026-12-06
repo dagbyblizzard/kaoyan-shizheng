@@ -14,8 +14,8 @@ main{max-width:820px;margin:0 auto;padding:18px 14px 90px}
 header.top{padding:8px 0 12px}
 header.top h1{font-size:23px;margin:0 0 4px;letter-spacing:.5px}
 header.top p{margin:0;color:var(--muted);font-size:13.5px}
-nav.days{display:flex;gap:7px;overflow-x:auto;padding:10px 0 12px;margin:2px 0 4px;border-bottom:1px solid var(--line);scrollbar-width:none}
-nav.days::-webkit-scrollbar{display:none}
+nav.days{display:flex;flex-wrap:wrap;gap:7px;padding:10px 0 12px;margin:2px 0 4px;border-bottom:1px solid var(--line)}
+@media (max-width:640px){nav.days{gap:5px}nav.days a{font-size:12px;padding:3px 9px}}
 nav.days a{flex:0 0 auto;font-size:13px;color:var(--accent);text-decoration:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:4px 11px;line-height:1.5}
 nav.days a small{display:block;color:var(--muted);font-size:10.5px;line-height:1.3}
 article.day{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 16px 8px;margin:16px 0;box-shadow:0 1px 2px rgba(0,0,0,.03)}
@@ -41,6 +41,9 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;margin-top:26px}
 .top-link{position:fixed;right:14px;bottom:18px;background:var(--accent);color:#fff;text-decoration:none;border-radius:50%;width:44px;height:44px;line-height:44px;text-align:center;font-size:18px;box-shadow:0 3px 10px rgba(0,0,0,.25);opacity:.9}
 .guide{scroll-margin-top:14px;border-left:4px solid var(--accent)}
 .guide h1{font-size:22px}
+.subnav{display:flex;gap:8px;margin:6px 0 12px}
+.subnav a{font-size:13px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 12px;color:var(--accent);background:var(--card)}
+.subnav a:hover{background:var(--soft)}
 @media (max-width:640px){
 table{display:block;border:0;margin:8px 0}
 thead{display:none}
@@ -56,7 +59,74 @@ td:empty{display:none}
 <header class="top"><h1>考研政治 · 每日时政</h1><p>每天5专题 + 29卡 + 10题 ｜ 全卷攻略 ｜ 已更新 18 天</p></header>
 <nav class="days"><a href="#gonglue">攻略<small>全卷</small></a><a href="#d1">第1天<small>11/20</small></a><a href="#d2">第2天<small>11/21</small></a><a href="#d3">第3天<small>11/22</small></a><a href="#d4">第4天<small>11/23</small></a><a href="#d5">第5天<small>11/24</small></a><a href="#d6">第6天<small>11/25</small></a><a href="#d7">第7天<small>11/26</small></a><a href="#d8">第8天<small>11/27</small></a><a href="#d9">第9天<small>11/28</small></a><a href="#d10">第10天<small>11/29</small></a><a href="#d11">第11天<small>11/30</small></a><a href="#d12">第12天<small>12/1</small></a><a href="#d13">第13天<small>12/2</small></a><a href="#d14">第14天<small>12/3</small></a><a href="#d15">第15天<small>12/4</small></a><a href="#d16">第16天<small>12/5</small></a><a href="#d17">第17天<small>12/6</small></a><a href="#d18">第18天<small>12/7</small></a></nav>
 <article class="day guide" id="gonglue">
-<div class="day-head"><span class="badge">攻略</span><time>全卷答题方法 · 选择＋分析</time></div>
+<div class="day-head"><span class="badge">攻略·精简版</span><time>考前速查 · 一页纸</time></div>
+<nav class="subnav"><a href="#gonglue">精简版</a><a href="#gonglue-full">详细版</a></nav>
+<h1>考研政治全卷攻略 · 精简版</h1>
+<blockquote>考前速查一页纸。需要展开的做法、例题、模板，点上方“详细版”。</blockquote>
+<h2>一、结构 &amp; 时间</h2>
+<table><thead><tr>
+<th>题型</th><th>题量</th><th>分值</th><th>建议时间</th>
+</tr></thead><tbody>
+<tr><td data-label="题型">单选</td><td data-label="题量">16</td><td data-label="分值">16</td><td data-label="建议时间">10—15 分钟</td></tr>
+<tr><td data-label="题型">多选</td><td data-label="题量">17</td><td data-label="分值">34</td><td data-label="建议时间">30—35 分钟</td></tr>
+<tr><td data-label="题型">分析</td><td data-label="题量">5</td><td data-label="分值">50</td><td data-label="建议时间">100—110 分钟</td></tr>
+<tr><td data-label="题型">检查</td><td data-label="题量">—</td><td data-label="分值">—</td><td data-label="建议时间">10—20 分钟</td></tr>
+</tbody></table>
+<p>顺序：选择（涂卡）→ 分析 34→38 → 检查。<strong>绝不空题。</strong></p>
+<h2>二、单选 5 步</h2>
+<ol>
+<li>只读设问，定题型（原因/意义/措施/体现/错误项）。</li>
+<li>读材料找四个“谁”：谁在做、对谁做、什么时候、什么领域。</li>
+<li>圈限定词：根本/本质/核心/首要/前提/基础/保障/目的/标志/已经/所有/不。</li>
+<li>逐项三问：本身对吗？合题吗？程度对吗？</li>
+<li>排三错，剩两个选最贴题；时政没见过找同词/近义。</li>
+</ol>
+<h2>三、多选 5 步</h2>
+<ol>
+<li>读设问：选正确还是错误。</li>
+<li>圈主体、领域、时间。</li>
+<li>逐项标“错/疑/对”。</li>
+<li>对“疑”问：能说出为什么错吗？说不出就选。</li>
+<li>数量校验：马原少全选，时政/夸夸题多全选，3 项概率最高。</li>
+</ol>
+<p><strong>只按两类理由排除</strong>：本身错（绝对化/张冠李戴/时态/偷换/夸张/否定）；不合题意（问 A 答 B）。</p>
+<h2>四、分析题五科骨架</h2>
+<table><thead><tr>
+<th>科目</th><th>骨架</th>
+</tr></thead><tbody>
+<tr><td data-label="科目">马原 34</td><td data-label="骨架">原理定位→原理阐述→材料结合→方法论</td></tr>
+<tr><td data-label="科目">毛中特 35</td><td data-label="骨架">是什么→为什么→怎么做</td></tr>
+<tr><td data-label="科目">史纲 36</td><td data-label="骨架">定时期→找任务→史实→意义→启示</td></tr>
+<tr><td data-label="科目">思修 37</td><td data-label="骨架">定性→原理 1—2 个→升华</td></tr>
+<tr><td data-label="科目">当代 38</td><td data-label="骨架">形势判断→中国主张→意义</td></tr>
+</tbody></table>
+<p>每题：分点①②③④；关键词放句首；每点带一句“材料中……”；约 600 字。</p>
+<h2>五、十个高频陷阱</h2>
+<ol>
+<li>绝对化：所有/一切/唯一/必须/一定/彻底。</li>
+<li>窄化：只/只能/单纯/纯粹/一元/一种。</li>
+<li>时态：已经/实现了/完成了/同步。</li>
+<li>夸张：根本/决定/取代/主导/解决了/支柱。</li>
+<li>否定：不再/没有/不包含/不可能。</li>
+<li>比较：比/高于/更优越/一脉相承/一样。</li>
+<li>张冠李戴：主体与行为错配。</li>
+<li>因果倒置：间接说成直接。</li>
+<li>不合题意：问 A 答 B。</li>
+<li>范围错位：国内/国际、基层/国家、质量/数量。</li>
+</ol>
+<blockquote>墓碑词是“高风险”不是“必错”；教材原话例外（如“实践是检验真理的唯一标准”）。</blockquote>
+<h2>六、考场清单</h2>
+<ul>
+<li>反向题题号旁画“×”，最后检查。</li>
+<li>多选只选 2 项的回看；全选超 8 道复查。</li>
+<li>分析题先看设问再读材料，先写要点再补解释。</li>
+<li>错字划两道，不涂黑；答案写对应题号框内。</li>
+<li>选择不超过 50 分钟；分析每题不超过 25 分钟；留 10 分钟检查。</li>
+</ul>
+</article>
+<article class="day guide" id="gonglue-full">
+<div class="day-head"><span class="badge">攻略·详细版</span><time>全卷方法 · 选择＋分析</time></div>
+<nav class="subnav"><a href="#gonglue">精简版</a><a href="#gonglue-full">详细版</a></nav>
 <h1>考研政治全卷答题攻略</h1>
 <blockquote>一页在手，选择＋分析全流程：怎么读题、怎么排错、怎么套模板、怎么分配时间。<br>适用：2027 考研政治（2026-12-19 初试）。</blockquote>
 <hr>
